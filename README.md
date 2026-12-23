@@ -58,7 +58,7 @@ Follow these steps to run CampusRide locally.
 
 Open your terminal and execute:
 
-git clone https://github.com/poojithavakada7-hue/CampusRide.git
+git clone https://github.com/indu-208/CampusRide.git
 
 3. Move the Project
 
